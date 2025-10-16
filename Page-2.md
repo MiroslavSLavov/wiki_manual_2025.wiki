@@ -27,6 +27,11 @@ This is table:
 | col1 text | col2 text | col3 text |
 | col1 text1 |  | col3 text1 |
 
+<div allign="left">
+     <a href="https://youtu.be/jsjt5_9emaM?list=RDjsjt5_9emaM">
+      <img src="https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg" style="width:80%;">
+    </a>
+</div>
 
 # Topic 3
 ## Topic 3 Subtitle
