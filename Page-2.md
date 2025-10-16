@@ -1,12 +1,24 @@
 # Second page from GitHub manual
 
 ## Table of contents
+1. [Topic 1](#Topic-1)<ul>
+1.1. [Topic 1 Subtitle](#topic-1-subtitle)
+2. [Topic 2](#Topic-2)<ul>
+2.1. [Topic 2 Subtitle](#Topic-2-Subtitle)
+3. [Topic 3](#Topic-3)<ul>
+3.1. [Topic 3 Subtitle](#Topic-3-Subtitle)
 
 # Topic 1
-## Topic 1 subtitle
+## Topic 1 Subtitle
 ### Task 1: Title of task 1
 Description of task 1
 Here are the steps to complete Task 1:
 1. Step 1
 2. Step 2
 3. ...
+
+# Topic 2
+## Topic 2 Subtitle
+
+# Topic 3
+## Topic 3 Subtitle
