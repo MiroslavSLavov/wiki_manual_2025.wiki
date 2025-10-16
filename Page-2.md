@@ -20,5 +20,13 @@ Here are the steps to complete Task 1:
 # Topic 2
 ## Topic 2 Subtitle
 
+This is table:
+
+| col1 | col2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
+| col1 text1 |  | col3 text1 |
+
+
 # Topic 3
 ## Topic 3 Subtitle
