@@ -29,7 +29,7 @@ This is table:
 
 <div allign="left">
      <a href="https://youtu.be/jsjt5_9emaM?list=RDjsjt5_9emaM">
-      <img src="https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg" style="width:80%;">
+      <img src="https://i.ytimg.com/vi/jsjt5_9emaM/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGGsgayhrMA8=&rs=AOn4CLBxnXVvToKP6zD7Hlk-yOx8GGvusQ" style="width:100%;">
     </a>
 </div>
 
