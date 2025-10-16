@@ -33,6 +33,8 @@ This is table:
 
 ![image](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg)
 
+[Test.txt](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/Test.txt)
+
 [Department of CST](https://kst.tugab.bg)
 
 [tesmail@testmail.com](mailto:tesmail@testmail.com)
