@@ -1,11 +1,11 @@
 # Second page from GitHub manual
 
 ## Table of contents
-1. [Topic 1](#Topic-1)<ul>
+1. [Topic 1](#Topic-1)<br>
 1.1. [Topic 1 Subtitle](#topic-1-subtitle)
-2. [Topic 2](#Topic-2)<ul>
+2. [Topic 2](#Topic-2)<br>
 2.1. [Topic 2 Subtitle](#Topic-2-Subtitle)
-3. [Topic 3](#Topic-3)<ul>
+3. [Topic 3](#Topic-3)<br>
 3.1. [Topic 3 Subtitle](#Topic-3-Subtitle)
 
 # Topic 1
@@ -40,6 +40,5 @@ This is table:
 
 [Test.txt](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/Test.txt)
 
-[Department of CST](https://kst.tugab.bg)
-
+[Department of CST](https://kst.tugab.bg)<br>
 [tesmail@testmail.com](mailto:tesmail@testmail.com)
