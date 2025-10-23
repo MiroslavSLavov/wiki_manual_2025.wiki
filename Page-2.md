@@ -41,9 +41,9 @@ _Text that must be italic._<br>
 Text that consist of **bold** and _italic_.<p>
 <ins>Underline text</ins>
 
-![image](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg)
+<div style="width: 60%;">![image](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg)</div>
 
 [Test.txt](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/Test.txt)
 
 [Department of CST](https://kst.tugab.bg)<br>
-[tesmail@testmail.com](mailto:tesmail@testmail.com)
+[testmail@testmail.com](mailto:tesmail@testmail.com)
