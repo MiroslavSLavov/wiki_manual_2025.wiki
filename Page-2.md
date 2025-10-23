@@ -38,7 +38,8 @@ This is table:
 **Text that must be bold.**<br>
 _Text that must be italic._<br>
 ***Text that must be bold and italic.***<p>
-Text that consist of **bold** and _italic_.
+Text that consist of **bold** and _italic_.<p>
+<ins>Underline text</ins>
 
 ![image](https://github.com/MiroslavSLavov/wiki_manual_2025/blob/main/unnamed.jpg)
 
